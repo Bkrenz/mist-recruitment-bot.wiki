@@ -1,1 +1,1 @@
-<Mist> - Illidan [H] - US
+\<Mist\> - Illidan [H] - US
